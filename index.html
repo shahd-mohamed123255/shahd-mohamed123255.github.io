@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahd Mohamed | Full-Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Shahd Mohamed, a full-stack web developer working with HTML, CSS, JavaScript, PHP, Laravel and MySQL." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Shahd Mohamed</a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="nav" class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-role">Full-stack web developer</p>
+          <h1>Hi, I'm Shahd Mohamed. I build web apps from the interface to the database.</h1>
+          <p class="hero-intro">
+            I'm a Computers and Information student who works with HTML, CSS,
+            JavaScript, PHP, Laravel and MySQL. I enjoy turning an idea into a
+            working website, and I'm looking for a team where I can keep learning.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See my projects</a>
+          </div>
+        </div>
+
+        <!-- ========= PHOTO SLOT =========
+             Put your photo in the "images" folder and name it profile.jpg
+             (or change the src below to your file name). -->
+        <div class="photo">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+              <span>Your photo here</span>
+              <small>images/profile.jpg</small>
+            </div>
+            <img
+              src="WhatsApp image 2026-09-19 at 9.04.41 AM.jpeg"
+              alt="Portrait of Shahd Mohamed"
+              onerror="this.remove()"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About me</h2>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              My path into web development started in a Web Design course at
+              university. I had to build a web project, and while working on it
+              I realized I enjoyed both the process of building a website and
+              seeing my ideas come to life. That made web development a career
+              I wanted, not just a subject I had to pass.
+            </p>
+            <p>
+              I began learning on my own, practicing HTML, CSS, Bootstrap and
+              JavaScript through small projects. Then I joined the NTI Web
+              Design Summer Training in 2025, where I worked on several tasks
+              and projects and gained hands-on experience.
+            </p>
+            <p>
+              Along the way I became curious about how web applications work
+              behind the screen. I'm now growing into a full-stack developer:
+              I've built full-stack projects with PHP and MySQL, and I'm working
+              with my team on a complete Laravel project for my graduation
+              project, where I take care of the back-end.
+            </p>
+
+            <h3>Education and experience</h3>
+            <ol class="timeline">
+              <li>
+                <span class="timeline-date">Now</span>
+                <div>
+                  <strong>Full-stack learning and team Laravel project</strong>
+                  <p>Building full-stack projects and a complete Laravel application with my university team.</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-date">2025</span>
+                <div>
+                  <strong>NTI Web Design Summer Training</strong>
+                  <p>Worked on multiple tasks and projects in HTML, CSS, Bootstrap and JavaScript.</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-date">BSc</span>
+                <div>
+                  <strong>Faculty of Computers and Information</strong>
+                  <p>Menoufia University. Studying programming, OOP, databases and web design.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="profile-card" aria-label="Profile information">
+            <h3>Profile</h3>
+            <dl>
+              <div><dt>Full name</dt><dd>Shahd Mohamed</dd></div>
+              <div><dt>Job title</dt><dd>Full-stack web developer</dd></div>
+              <div><dt>Level</dt><dd>Junior, still studying and building experience</dd></div>
+              <div><dt>Location</dt><dd>Egypt</dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:shahd@gmail.com">shahd@gmail.com</a></dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+201010123669">01010123669</a></dd></div>
+              <div><dt>University</dt><dd>Faculty of Computers and Information, Menoufia University</dd></div>
+              <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/shahd-mohamed-b3082b396" target="_blank" rel="noopener">Shahd Mohamed</a></dd></div>
+              <div><dt>Open to</dt><dd>Internships and junior full-stack roles</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-tint">
+      <div class="container">
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+          <div>
+            <h3>Front-end</h3>
+            <ul class="chips">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Bootstrap</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Back-end and database</h3>
+            <ul class="chips">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>MySQL</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Programming</h3>
+            <ul class="chips">
+              <li>C++</li>
+              <li>Java</li>
+              <li>OOP</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Tools</h3>
+            <ul class="chips">
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+
+        <ul class="projects">
+          <li class="project">
+            <div class="project-meta">
+              <h3>Laravel team project</h3>
+              <span>University · Graduation project</span>
+            </div>
+            <div class="project-body">
+              <p>
+                A complete Laravel web application built with my university
+                team. I work on the back-end.
+              </p>
+              <ul class="chips chips-small">
+                <li>Laravel</li><li>PHP</li><li>MySQL</li><li>Git</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="project">
+            <div class="project-meta">
+              <h3>Full-stack projects (2)</h3>
+              <span>NTI · Training</span>
+            </div>
+            <div class="project-body">
+              <p>
+                Two full-stack projects, including one built with PHP and MySQL.
+              </p>
+              <ul class="chips chips-small">
+                <li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="project">
+            <div class="project-meta">
+              <h3>Web design projects (3)</h3>
+              <span>NTI · Summer Training 2025</span>
+            </div>
+            <div class="project-body">
+              <p>
+                Three responsive websites built during the NTI Web Design
+                Summer Training.
+              </p>
+              <ul class="chips chips-small">
+                <li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section-tint">
+      <div class="container">
+        <h2>Contact</h2>
+
+        <div class="contact-grid">
+          <div class="contact-text">
+            <p>
+              I'm open to internships and junior full-stack roles at startups
+              and tech companies. Send me a message and I'll reply as soon as I can.
+            </p>
+            <ul class="contact-links">
+              <li><a href="mailto:shahd@gmail.com">shahd@gmail.com</a></li>
+              <li><a href="tel:+201010123669">01010123669</a></li>
+              <li><a href="https://www.linkedin.com/in/shahd-mohamed-b3082b396" target="_blank" rel="noopener">LinkedIn</a></li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Shahd Mohamed. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
